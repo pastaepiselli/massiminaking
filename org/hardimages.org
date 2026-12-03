@@ -11,4 +11,4 @@
 
 #+CAPTION: thug life
 #+ATTR_HTML: :width 300px :heigth 300px
-[[file:../images.rich-spongebob.jpg]]
+[[file:../images/rich-spongebob.jpg]]
